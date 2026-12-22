@@ -18,9 +18,9 @@ Desenvolvedora fullstack com foco em aplicações web modernas, do front-end ao 
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| **[TimeOff](https://github.com/whoisnathaliamelo/time-off)** | Sistema fullstack de gestão de férias e folgas, com painel do colaborador, dashboard do gestor, autenticação e controle de acesso por perfil | Next.js · React 19 · TypeScript · Prisma · PostgreSQL |
+| **[Projeto UCA](https://github.com/whoisnathaliamelo/Projeto-uca)** | Sistema de gerenciamento de vídeos e lives (YouTube e Vimeo), com cadastro, filtros e relatórios por usuário | Node.js · Express · JavaScript · HTML · CSS |
 | **[Hapto](https://github.com/whoisnathaliamelo/hapto)** · [demo](https://hapto.vercel.app) | Design system focado em ergonomia mobile e acessibilidade tátil (WCAG 2.2), com playground de *thumb zone* | Next.js · React 19 · TypeScript · Tailwind v4 |
-| **[Culture Hub](https://github.com/whoisnathaliamelo/Projeto-eventos-2)** | Plataforma de eventos culturais: API REST + interface web | Node.js · Express · HTML · CSS |
-| **[Alunos App](https://github.com/whoisnathaliamelo/alunos-app)** | CRUD mobile de alunos com persistência local | Flutter · Dart |
 
 ---
 
