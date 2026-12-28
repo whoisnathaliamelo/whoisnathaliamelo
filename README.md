@@ -59,3 +59,17 @@
     <img src="./assets/stack-light.svg" alt="Stack: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, REST APIs, Flutter, Dart, Figma, Design Systems, WCAG 2.2, Git, GitHub, Vercel, VS Code" width="100%" />
   </picture>
 </p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stats-dark.svg" />
+    <img src="./assets/sec-stats-light.svg" alt="03 — Atividade no GitHub (atualizado automaticamente)" width="100%" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <img src="./assets/stats-light.svg" alt="Atividade no GitHub: commits realizados, contribuições totais e projetos públicos" width="100%" />
+  </picture>
+</p>
