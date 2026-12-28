@@ -29,7 +29,21 @@
 </p>
 
 <p>
-  <a href="https://hapto.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hapto-dark.svg" /><img src="./assets/hapto-light.svg" alt="Hapto — Design system de ergonomia mobile e acessibilidade WCAG 2.2" width="49%" /></picture></a><picture><img src="./assets/spacer.svg" alt="" width="1.9%" /></picture><a href="https://github.com/whoisnathaliamelo/Projeto-uca"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/uca-dark.svg" /><img src="./assets/uca-light.svg" alt="Projeto UCA — Plataforma de gerenciamento de vídeos e lives" width="49%" /></picture></a>
+  <a href="https://hapto.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hapto-dark.svg" />
+      <img src="./assets/hapto-light.svg" alt="Hapto — Design system de ergonomia mobile e acessibilidade WCAG 2.2" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/whoisnathaliamelo/Projeto-uca">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/uca-dark.svg" />
+      <img src="./assets/uca-light.svg" alt="Projeto UCA — Plataforma de gerenciamento de vídeos e lives" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <p>
