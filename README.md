@@ -4,7 +4,7 @@ Desenvolvedora Fullstack — React, Next.js, TypeScript e Node.js.
 
 Construo aplicações web de ponta a ponta: modelagem de dados, APIs, autenticação e interfaces. Tenho interesse especial em UI/UX, design systems e acessibilidade, com atenção à ergonomia em dispositivos móveis.
 
-<a href="mailto:whoisnathaliamelo@gmail.com"><img src="https://img.shields.io/badge/whoisnathaliamelo%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white" alt="whoisnathaliamelo@gmail.com" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=whoisnathaliamelo@gmail.com"><img src="https://img.shields.io/badge/whoisnathaliamelo%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white" alt="Enviar email pelo Gmail para whoisnathaliamelo@gmail.com" /></a>
 <!-- LinkedIn: troque SEU-USUARIO e remova os marcadores de comentário
 <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 -->
